@@ -1900,6 +1900,11 @@
     flex-wrap: wrap;
     gap: 12px;
   }
+  .foot-bottom a {
+    color: var(--muted);
+    transition: color 0.2s ease;
+  }
+  .foot-bottom a:hover { color: var(--gold); }
 
   /* ============ SCROLL REVEAL ============ */
   .reveal {
@@ -2583,12 +2588,13 @@
         <ul>
           <li><a href="https://palma.llc" data-i18n="footer.c1">Main Site</a></li>
           <li><a href="https://app.palma.llc/" data-i18n="footer.c2">Contact</a></li>
+          <li><a href="/privacy" data-i18n="footer.privacy">Privacy Policy</a></li>
         </ul>
       </div>
     </div>
     <div class="foot-bottom">
       <span><span data-i18n="footer.copy">&copy; <span id="yr"></span> Palma Building Solutions. All rights reserved.</span></span>
-      <span>tools.palma.llc</span>
+      <span><a href="/privacy" data-i18n="footer.privacy">Privacy Policy</a> · tools.palma.llc</span>
     </div>
   </div>
 </footer>
@@ -2712,6 +2718,7 @@
       "footer.t3": "Permit History Check",
       "footer.c1": "Main Site",
       "footer.c2": "Contact",
+      "footer.privacy": "Privacy Policy",
       "footer.copy": "&copy; <span id=\"yr\"></span> Palma Building Solutions. All rights reserved."
     },
     es: {
@@ -2829,6 +2836,7 @@
       "footer.t3": "Verificar Historial",
       "footer.c1": "Sitio Principal",
       "footer.c2": "Contacto",
+      "footer.privacy": "Política de Privacidad",
       "footer.copy": "&copy; <span id=\"yr\"></span> Palma Building Solutions. Todos los derechos reservados."
     }
   };
