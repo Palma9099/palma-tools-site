@@ -1,0 +1,880 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Privacy Policy | Palma Building Solutions Tools</title>
+<meta name="description" content="Privacy policy for tools.palma.llc: analytics, advertising pixels, session recording, email form submissions, and how to contact Palma Building Solutions about your data." />
+<meta name="theme-color" content="#181f26" />
+<link rel="canonical" href="https://tools.palma.llc/privacy" />
+
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="Palma Building Solutions" />
+<meta property="og:title" content="Privacy Policy | Palma Building Solutions Tools" />
+<meta property="og:description" content="How tools.palma.llc collects and uses information, including Google Analytics, Meta Pixel, Microsoft Clarity, and Vercel Insights." />
+<meta property="og:url" content="https://tools.palma.llc/privacy" />
+<meta property="og:image" content="https://tools.palma.llc/assets/og-image.jpg" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Privacy Policy | Palma Building Solutions Tools" />
+<meta name="twitter:description" content="How tools.palma.llc collects and uses information." />
+<meta name="twitter:image" content="https://tools.palma.llc/assets/og-image.jpg" />
+
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png" />
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+  :root {
+    --gold: #b68a4b;
+    --gold-light: #d4a96a;
+    --gold-dark: #8f6b35;
+    --gold-glow: rgba(182, 138, 75, 0.45);
+    --charcoal: #0f151b;
+    --charcoal-1: #141b22;
+    --charcoal-2: #1a222b;
+    --charcoal-3: #232e39;
+    --white: #ffffff;
+    --off-white: #f8f6f2;
+    --muted: #a9b3bd;
+    --muted-dim: #6f7a85;
+    --border: rgba(182, 138, 75, 0.18);
+    --border-strong: rgba(182, 138, 75, 0.35);
+    --shadow-lg: 0 25px 60px -15px rgba(0,0,0,0.55);
+    --ease-out: cubic-bezier(0.2, 0.8, 0.2, 1);
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    background: var(--charcoal);
+    color: var(--white);
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overflow-x: hidden;
+    position: relative;
+  }
+
+  h1, h2, h3, .serif {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-weight: 700;
+    letter-spacing: -0.01em;
+  }
+
+  a { color: inherit; text-decoration: none; }
+
+  .container {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 24px;
+    position: relative;
+    z-index: 2;
+  }
+
+  .aurora {
+    position: fixed;
+    inset: 0;
+    z-index: 0;
+    pointer-events: none;
+    overflow: hidden;
+  }
+  .aurora::before,
+  .aurora::after,
+  .aurora .blob {
+    content: "";
+    position: absolute;
+    border-radius: 50%;
+    filter: blur(100px);
+    opacity: 0.55;
+    mix-blend-mode: screen;
+  }
+  .aurora::before {
+    width: 55vw; height: 55vw;
+    left: -10vw; top: -15vw;
+    background: radial-gradient(circle, rgba(182, 138, 75, 0.55), transparent 60%);
+  }
+  .aurora::after {
+    width: 48vw; height: 48vw;
+    right: -12vw; top: 20vh;
+    background: radial-gradient(circle, rgba(212, 169, 106, 0.38), transparent 60%);
+  }
+  .aurora .blob {
+    width: 38vw; height: 38vw;
+    left: 40vw; top: 60vh;
+    background: radial-gradient(circle, rgba(143, 107, 53, 0.38), transparent 60%);
+  }
+
+  .grain {
+    position: fixed;
+    inset: 0;
+    z-index: 1;
+    pointer-events: none;
+    opacity: 0.35;
+    mix-blend-mode: overlay;
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='220' height='220'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 0.71 0 0 0 0 0.54 0 0 0 0 0.29 0 0 0 0.08 0'/></filter><rect width='100%25' height='100%25' filter='url(%23n)'/></svg>");
+  }
+
+  nav {
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    background: rgba(15, 21, 27, 0.72);
+    backdrop-filter: saturate(140%) blur(16px);
+    -webkit-backdrop-filter: saturate(140%) blur(16px);
+    border-bottom: 1px solid var(--border);
+  }
+  nav.is-scrolled {
+    background: rgba(15, 21, 27, 0.92);
+    border-bottom-color: var(--border-strong);
+  }
+  .nav-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 72px;
+    gap: 12px;
+  }
+  .brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+  .brand img {
+    height: 44px;
+    width: 44px;
+    border-radius: 8px;
+    object-fit: cover;
+  }
+  .brand-text {
+    display: flex;
+    flex-direction: column;
+    line-height: 1.1;
+  }
+  .brand-text .name {
+    font-family: 'Playfair Display', serif;
+    font-weight: 700;
+    font-size: 18px;
+    color: var(--gold);
+    letter-spacing: 0.08em;
+  }
+  .brand-text .sub {
+    font-size: 10px;
+    text-transform: uppercase;
+    letter-spacing: 0.28em;
+    color: var(--muted);
+  }
+  .nav-links {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+  }
+  .nav-links a {
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--muted);
+    transition: color 0.2s ease;
+    position: relative;
+  }
+  .nav-links a:not(.nav-cta)::after {
+    content: "";
+    position: absolute;
+    left: 0; right: 0;
+    bottom: -4px;
+    height: 1px;
+    background: var(--gold);
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 0.35s var(--ease-out);
+  }
+  .nav-links a:not(.nav-cta):hover { color: var(--gold); }
+  .nav-links a:not(.nav-cta):hover::after { transform: scaleX(1); }
+  .nav-cta {
+    padding: 10px 20px;
+    border: 1px solid var(--gold);
+    color: var(--gold) !important;
+    border-radius: 999px;
+    font-weight: 600 !important;
+  }
+  .nav-cta:hover {
+    color: var(--charcoal) !important;
+    background: var(--gold);
+  }
+
+  .lang-toggle {
+    display: inline-flex;
+    flex-shrink: 0;
+    background: rgba(255,255,255,0.04);
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    overflow: hidden;
+  }
+  .lang-toggle button {
+    background: none;
+    border: none;
+    color: var(--muted);
+    padding: 6px 12px;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    cursor: pointer;
+  }
+  .lang-toggle button.active {
+    background: var(--gold);
+    color: var(--charcoal);
+  }
+  .lang-toggle button:hover:not(.active) { color: var(--gold); }
+
+  @media (max-width: 720px) {
+    .nav-links { gap: 10px; }
+    .nav-links a:not(.nav-cta) { display: none; }
+    .nav-cta { padding: 8px 12px; font-size: 13px; white-space: nowrap; }
+  }
+  @media (max-width: 420px) {
+    .brand-text { display: none; }
+  }
+
+  .policy {
+    padding: 72px 0 96px;
+    position: relative;
+  }
+  .policy-head {
+    max-width: 760px;
+    margin-bottom: 40px;
+  }
+  .eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 8px 16px;
+    background: rgba(182, 138, 75, 0.08);
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    font-size: 12px;
+    font-weight: 500;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 20px;
+  }
+  .policy h1 {
+    font-size: clamp(2rem, 4.4vw, 3.4rem);
+    line-height: 1.08;
+    margin-bottom: 16px;
+  }
+  .policy-meta {
+    color: var(--muted);
+    font-size: 0.95rem;
+  }
+  .policy-layout {
+    display: grid;
+    grid-template-columns: 220px 1fr;
+    gap: 48px;
+    align-items: start;
+  }
+  @media (max-width: 900px) {
+    .policy-layout { grid-template-columns: 1fr; gap: 28px; }
+  }
+  .toc {
+    position: sticky;
+    top: 96px;
+    padding: 20px;
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    background: rgba(20, 27, 34, 0.72);
+  }
+  .toc h2 {
+    font-family: 'Inter', sans-serif;
+    font-size: 12px;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 12px;
+  }
+  .toc ol {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .toc a {
+    color: var(--muted);
+    font-size: 0.88rem;
+  }
+  .toc a:hover { color: var(--gold); }
+  @media (max-width: 900px) {
+    .toc { position: static; }
+  }
+
+  .policy-body {
+    max-width: 760px;
+  }
+  .policy-body section {
+    margin-bottom: 36px;
+    padding-bottom: 8px;
+  }
+  .policy-body h2 {
+    font-size: 1.45rem;
+    margin-bottom: 12px;
+  }
+  .policy-body h3 {
+    font-size: 1.08rem;
+    margin: 18px 0 8px;
+    color: var(--gold-light);
+  }
+  .policy-body p,
+  .policy-body li {
+    color: var(--muted);
+    font-size: 0.98rem;
+  }
+  .policy-body p { margin-bottom: 12px; }
+  .policy-body ul,
+  .policy-body ol {
+    padding-left: 1.2rem;
+    margin: 0 0 12px;
+  }
+  .policy-body li { margin-bottom: 8px; }
+  .policy-body a {
+    color: var(--gold-light);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+  .policy-body a:hover { color: var(--gold); }
+  .policy-body code {
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    font-size: 0.86em;
+    color: var(--off-white);
+    background: rgba(255,255,255,0.05);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    padding: 1px 6px;
+  }
+  .note {
+    border: 1px solid var(--border);
+    background: rgba(182, 138, 75, 0.08);
+    border-radius: 14px;
+    padding: 16px 18px;
+    margin: 16px 0 8px;
+  }
+  .note p { margin: 0; }
+
+  footer {
+    padding: 64px 0 40px;
+    border-top: 1px solid var(--border);
+    background: rgba(10, 15, 20, 0.6);
+    position: relative;
+  }
+  .foot-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 40px;
+    margin-bottom: 40px;
+  }
+  @media (max-width: 720px) {
+    .foot-grid { grid-template-columns: 1fr; }
+  }
+  .foot-about p {
+    color: var(--muted);
+    font-size: 0.9rem;
+    margin-top: 12px;
+    max-width: 360px;
+  }
+  .foot-col h4 {
+    font-family: 'Inter', sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.18em;
+    color: var(--gold);
+    margin-bottom: 16px;
+  }
+  .foot-col ul { list-style: none; display: flex; flex-direction: column; gap: 10px; }
+  .foot-col a {
+    color: var(--muted);
+    font-size: 0.92rem;
+    display: inline-block;
+  }
+  .foot-col a:hover { color: var(--gold); }
+  .foot-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 24px;
+    border-top: 1px solid var(--border);
+    font-size: 0.85rem;
+    color: var(--muted);
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+  .foot-bottom a { color: var(--muted); }
+  .foot-bottom a:hover { color: var(--gold); }
+
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+      animation-duration: 0.001ms !important;
+      transition-duration: 0.001ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+</style>
+
+<!-- Google tag (gtag.js), GA4 retargeting -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-YBQ1SM3F7M"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-YBQ1SM3F7M');
+</script>
+
+<!-- Meta Pixel Code -->
+<script>
+  !function(f,b,e,v,n,t,s)
+  {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+  n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+  if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+  n.queue=[];t=b.createElement(e);t.async=!0;
+  t.src=v;s=b.getElementsByTagName(e)[0];
+  s.parentNode.insertBefore(t,s)}(window, document,'script',
+  'https://connect.facebook.net/en_US/fbevents.js');
+  fbq('init', '428330677033994');
+  fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+  src="https://www.facebook.com/tr?id=428330677033994&ev=PageView&noscript=1"/></noscript>
+<!-- End Meta Pixel Code -->
+</head>
+<body>
+
+<div class="aurora" aria-hidden="true"><span class="blob"></span></div>
+<div class="grain" aria-hidden="true"></div>
+
+<nav id="topnav">
+  <div class="container nav-inner">
+    <a href="/" class="brand" aria-label="Palma Building Solutions Tools">
+      <img src="/assets/logo-128.webp" alt="Palma Building Solutions logo" width="44" height="44" />
+      <div class="brand-text">
+        <span class="name">PALMA</span>
+        <span class="sub">Building Solutions</span>
+      </div>
+    </a>
+    <div class="nav-links">
+      <a href="/" data-i18n="nav.tools">Tools</a>
+      <a href="/#checklist" data-i18n="nav.checklist">Free PDF</a>
+      <a href="https://palma.llc" class="nav-cta" data-i18n="nav.main">Main Site →</a>
+      <div class="lang-toggle" role="group" aria-label="Language">
+        <button type="button" data-lang="en" class="active" aria-pressed="true">EN</button>
+        <button type="button" data-lang="es" aria-pressed="false">ES</button>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<main class="policy">
+  <div class="container">
+    <div class="policy-head">
+      <span class="eyebrow" data-i18n="policy.eyebrow">Legal</span>
+      <h1 data-i18n="policy.title">Privacy Policy</h1>
+      <p class="policy-meta" data-i18n="policy.updated">Last updated: December 28, 2026. This policy covers tools.palma.llc only.</p>
+    </div>
+
+    <div class="policy-layout">
+      <aside class="toc" aria-label="On this page">
+        <h2 data-i18n="toc.title">On this page</h2>
+        <ol>
+          <li><a href="#who" data-i18n="toc.who">Who we are</a></li>
+          <li><a href="#collect" data-i18n="toc.collect">What we collect</a></li>
+          <li><a href="#tracking" data-i18n="toc.tracking">Tracking technologies</a></li>
+          <li><a href="#forms" data-i18n="toc.forms">Email and contact</a></li>
+          <li><a href="#use" data-i18n="toc.use">How we use information</a></li>
+          <li><a href="#share" data-i18n="toc.share">Sharing</a></li>
+          <li><a href="#choices" data-i18n="toc.choices">Your choices</a></li>
+          <li><a href="#retain" data-i18n="toc.retain">Retention</a></li>
+          <li><a href="#contact" data-i18n="toc.contact">Contact</a></li>
+        </ol>
+      </aside>
+
+      <article class="policy-body">
+        <section id="who">
+          <h2 data-i18n="who.title">Who we are</h2>
+          <p data-i18n="who.p1">This Privacy Policy describes how Palma Building Solutions (“Palma,” “we,” “us”) collects, uses, and shares information when you visit <a href="https://tools.palma.llc">tools.palma.llc</a>.</p>
+          <p data-i18n="who.p2">Palma Building Solutions coordinates permitting and project work in Florida. We are not an engineering or contracting firm. Linked tools such as Permit Ready, Start a Project, Permit History Check, and Palma Permit run on separate sites and may have their own privacy practices.</p>
+        </section>
+
+        <section id="collect">
+          <h2 data-i18n="collect.title">Information we collect</h2>
+          <p data-i18n="collect.p1">When you use this site, we and our service providers collect information in these categories:</p>
+          <ul>
+            <li data-i18n="collect.l1"><strong>Usage and device data</strong> such as pages viewed, referring URL, approximate location derived from IP address, browser, operating system, device type, and interaction events (for example, which tool card you click).</li>
+            <li data-i18n="collect.l2"><strong>Identifiers and cookies</strong> set by analytics and advertising tools, including Google Analytics, Meta Pixel, and Microsoft Clarity.</li>
+            <li data-i18n="collect.l3"><strong>Session interaction data</strong> collected by Microsoft Clarity, including clicks, scrolls, mouse movement, and page structure used to reconstruct a visit.</li>
+            <li data-i18n="collect.l4"><strong>Email address and form fields</strong> if you submit the HVHZ checklist form on the homepage.</li>
+            <li data-i18n="collect.l5"><strong>Correspondence</strong> if you email us, including the address you write from and the contents of your message.</li>
+            <li data-i18n="collect.l6"><strong>Language preference</strong> stored in your browser’s local storage under the key <code>palma.lang</code> so the site can remember English or Spanish. This value stays on your device.</li>
+          </ul>
+          <p data-i18n="collect.p2">We do not ask for account passwords on this site. We do not collect payment card numbers on tools.palma.llc.</p>
+        </section>
+
+        <section id="tracking">
+          <h2 data-i18n="tracking.title">Tracking technologies currently active</h2>
+          <p data-i18n="tracking.p1">The following tools are loaded on pages of tools.palma.llc, including this Privacy Policy page.</p>
+
+          <h3 data-i18n="ga.title">Google Analytics 4</h3>
+          <p data-i18n="ga.p1">We use Google Analytics 4 with measurement ID <code>G-YBQ1SM3F7M</code>. Google’s script loads from <code>googletagmanager.com</code> and records page views and related usage data. Google Analytics uses cookies such as <code>_ga</code> to distinguish visitors and sessions. We use this data to understand traffic and to support advertising measurement and retargeting. Google’s privacy policy is at <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">policies.google.com/privacy</a>. You can opt out of Google Analytics with the <a href="https://tools.google.com/dlpage/gaoptout" target="_blank" rel="noopener">Google Analytics Opt-out Browser Add-on</a>.</p>
+
+          <h3 data-i18n="meta.title">Meta Pixel</h3>
+          <p data-i18n="meta.p1">We use the Meta Pixel with ID <code>428330677033994</code>. The pixel loads from <code>connect.facebook.net</code> and sends a PageView event when a page loads. If JavaScript is disabled, a noscript image request is sent to Facebook. Meta may set cookies such as <code>_fbp</code> and use this data for advertising, measurement, and retargeting. Meta’s privacy policy is at <a href="https://www.facebook.com/privacy/policy/" target="_blank" rel="noopener">facebook.com/privacy/policy</a>. You can manage ad preferences in your Meta account settings.</p>
+
+          <h3 data-i18n="clarity.title">Microsoft Clarity</h3>
+          <p data-i18n="clarity.p1">We use Microsoft Clarity with project ID <code>wefumv75a3</code>. Clarity records how visitors use the site, including clicks, scrolling, mouse movement, and a reconstruction of the page. It also receives custom events from this site, such as tool-card clicks and checklist form submissions. Clarity sets cookies such as <code>_clck</code> and <code>_clsk</code>. Microsoft’s privacy statement is at <a href="https://privacy.microsoft.com/privacystatement" target="_blank" rel="noopener">privacy.microsoft.com/privacystatement</a>.</p>
+
+          <h3 data-i18n="vercel.title">Vercel Insights</h3>
+          <p data-i18n="vercel.p1">This site is hosted on Vercel and loads Vercel Web Analytics from <code>/_vercel/insights/script.js</code>. Vercel Analytics records page views and custom events such as tool clicks and checklist submissions. Vercel states that Web Analytics does not use cookies. Visitors are identified with a hash derived from the request that is discarded after 24 hours. Data points can include timestamp, URL, referrer, filtered query parameters, coarse location, operating system, browser, and device type. Vercel’s analytics privacy documentation is at <a href="https://vercel.com/docs/analytics/privacy-policy" target="_blank" rel="noopener">vercel.com/docs/analytics/privacy-policy</a>.</p>
+
+          <h3 data-i18n="fonts.title">Google Fonts</h3>
+          <p data-i18n="fonts.p1">Pages on this site load the Playfair Display and Inter fonts from Google Fonts. That request sends your IP address and browser information to Google.</p>
+        </section>
+
+        <section id="forms">
+          <h2 data-i18n="forms.title">Email form and contact submissions</h2>
+          <p data-i18n="forms.p1">The homepage includes a form that asks for an email address in exchange for the free South Florida HVHZ Permit Checklist PDF. If you submit the form, the fields sent with that request are:</p>
+          <ul>
+            <li data-i18n="forms.l1">The email address you enter</li>
+            <li data-i18n="forms.l2">A subject line identifying the download as a lead from tools.palma.llc</li>
+            <li data-i18n="forms.l3">A source tag of <code>tools.palma.llc landing</code></li>
+            <li data-i18n="forms.l4">A hidden anti-spam field</li>
+          </ul>
+          <p data-i18n="forms.p2">The form is configured to post to Formspree. Until a live Formspree form ID is connected, the page still delivers the PDF after you enter an email, and the address is not transmitted to Formspree. Submitting the form still sends a <code>lead_captured</code> event to Vercel Analytics and Microsoft Clarity. That event does not include the email address.</p>
+          <p data-i18n="forms.p3">When form delivery is active, we use submitted email addresses to send the checklist and, unless you unsubscribe, related permit information. We do not sell email addresses. The homepage states that we never share your email; we share it only with processors needed to deliver the form, as described below.</p>
+          <div class="note">
+            <p data-i18n="forms.note">This site does not host a separate contact form. “Contact” and “Talk to a Specialist” links go to <a href="https://app.palma.llc/">app.palma.llc</a>, which may collect additional information under that app’s own practices. You can also email <a href="mailto:office@palma.llc">office@palma.llc</a>.</p>
+          </div>
+        </section>
+
+        <section id="use">
+          <h2 data-i18n="use.title">How we use information</h2>
+          <ul>
+            <li data-i18n="use.l1">To operate and improve tools.palma.llc</li>
+            <li data-i18n="use.l2">To measure traffic, which tools visitors open, and whether the checklist form is used</li>
+            <li data-i18n="use.l3">To understand on-page behavior through heatmaps and session recordings</li>
+            <li data-i18n="use.l4">To measure advertising and to retarget visitors with ads on Google and Meta platforms</li>
+            <li data-i18n="use.l5">To deliver the checklist and respond to privacy or business inquiries</li>
+            <li data-i18n="use.l6">To protect the site against spam and abuse</li>
+          </ul>
+        </section>
+
+        <section id="share">
+          <h2 data-i18n="share.title">How we share information</h2>
+          <p data-i18n="share.p1">We do not sell personal information. We share information with service providers that help us run this site, including:</p>
+          <ul>
+            <li data-i18n="share.l1">Google (Analytics and Fonts)</li>
+            <li data-i18n="share.l2">Meta (Meta Pixel)</li>
+            <li data-i18n="share.l3">Microsoft (Clarity)</li>
+            <li data-i18n="share.l4">Vercel (hosting and Web Analytics)</li>
+            <li data-i18n="share.l5">Formspree, if and when the checklist form is connected to a live Formspree endpoint</li>
+          </ul>
+          <p data-i18n="share.p2">These providers process information under their own terms and privacy policies. We may also disclose information if required by law, or to protect the rights, safety, and property of Palma, our visitors, or others.</p>
+        </section>
+
+        <section id="choices">
+          <h2 data-i18n="choices.title">Your choices and rights</h2>
+          <p data-i18n="choices.p1">You can limit cookies through your browser settings, use the Google Analytics opt-out add-on, and adjust ad settings in your Google and Meta accounts. Blocking cookies may affect analytics and advertising features. The site will still load.</p>
+          <p data-i18n="choices.p2">Depending on where you live, you may have the right to request access to, correction of, or deletion of personal information we hold about you, and to ask questions about this policy. To make a request, email <a href="mailto:office@palma.llc">office@palma.llc</a>. We may need to verify your identity before fulfilling a request.</p>
+          <p data-i18n="choices.p3">This site is intended for adults seeking permit and property information. We do not knowingly collect personal information from children under 13.</p>
+        </section>
+
+        <section id="retain">
+          <h2 data-i18n="retain.title">Retention</h2>
+          <p data-i18n="retain.p1">We keep information for as long as needed for the purposes in this policy, including analytics retention periods set by Google, Meta, Microsoft, and Vercel, and for as long as needed to respond to inquiries. Checklist emails, once collected, are kept until you ask us to delete them or until they are no longer needed for the stated purpose.</p>
+        </section>
+
+        <section id="changes">
+          <h2 data-i18n="changes.title">Changes to this policy</h2>
+          <p data-i18n="changes.p1">We may update this Privacy Policy when our tools or practices change. The “Last updated” date at the top of this page will change when we do. Continued use of tools.palma.llc after an update means you acknowledge the revised policy.</p>
+        </section>
+
+        <section id="contact">
+          <h2 data-i18n="contact.title">Contact</h2>
+          <p data-i18n="contact.p1">Privacy questions and data requests: <a href="mailto:office@palma.llc">office@palma.llc</a></p>
+          <p data-i18n="contact.p2">Palma Building Solutions<br />Website: <a href="https://tools.palma.llc">tools.palma.llc</a><br />Main site: <a href="https://palma.llc">palma.llc</a></p>
+        </section>
+      </article>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="container">
+    <div class="foot-grid">
+      <div class="foot-about">
+        <a href="https://palma.llc" class="brand">
+          <img src="/assets/logo-128.webp" alt="Palma Building Solutions" width="44" height="44" />
+          <div class="brand-text">
+            <span class="name">PALMA</span>
+            <span class="sub">Building Solutions</span>
+          </div>
+        </a>
+        <p data-i18n="footer.about">Permitting and project coordination in Florida. Helping property owners, realtors, and developers navigate the permit process with confidence. Palma Building Solutions coordinates a network of independently licensed Florida professionals and is not itself an engineering or contracting firm.</p>
+      </div>
+      <div class="foot-col">
+        <h4 data-i18n="footer.col1">Tools</h4>
+        <ul>
+          <li><a href="https://permitready.vercel.app/" target="_blank" rel="noopener">Permit Ready</a></li>
+          <li><a href="https://app.palma.llc/" target="_blank" rel="noopener" data-i18n="footer.t2">Start a Project</a></li>
+          <li><a href="https://permit-check-mvp.vercel.app/" target="_blank" rel="noopener" data-i18n="footer.t3">Permit History Check</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h4 data-i18n="footer.col2">Company</h4>
+        <ul>
+          <li><a href="https://palma.llc" data-i18n="footer.c1">Main Site</a></li>
+          <li><a href="https://app.palma.llc/" data-i18n="footer.c2">Contact</a></li>
+          <li><a href="/privacy" data-i18n="footer.privacy">Privacy Policy</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span><span data-i18n="footer.copy">&copy; <span id="yr"></span> Palma Building Solutions. All rights reserved.</span></span>
+      <span><a href="/privacy" data-i18n="footer.privacy">Privacy Policy</a> · tools.palma.llc</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const I18N = {
+    en: {
+      "nav.tools": "Tools",
+      "nav.checklist": "Free PDF",
+      "nav.main": "Main Site →",
+      "policy.eyebrow": "Legal",
+      "policy.title": "Privacy Policy",
+      "policy.updated": "Last updated: December 28, 2026. This policy covers tools.palma.llc only.",
+      "toc.title": "On this page",
+      "toc.who": "Who we are",
+      "toc.collect": "What we collect",
+      "toc.tracking": "Tracking technologies",
+      "toc.forms": "Email and contact",
+      "toc.use": "How we use information",
+      "toc.share": "Sharing",
+      "toc.choices": "Your choices",
+      "toc.retain": "Retention",
+      "toc.contact": "Contact",
+      "who.title": "Who we are",
+      "who.p1": "This Privacy Policy describes how Palma Building Solutions (“Palma,” “we,” “us”) collects, uses, and shares information when you visit <a href=\"https://tools.palma.llc\">tools.palma.llc</a>.",
+      "who.p2": "Palma Building Solutions coordinates permitting and project work in Florida. We are not an engineering or contracting firm. Linked tools such as Permit Ready, Start a Project, Permit History Check, and Palma Permit run on separate sites and may have their own privacy practices.",
+      "collect.title": "Information we collect",
+      "collect.p1": "When you use this site, we and our service providers collect information in these categories:",
+      "collect.l1": "<strong>Usage and device data</strong> such as pages viewed, referring URL, approximate location derived from IP address, browser, operating system, device type, and interaction events (for example, which tool card you click).",
+      "collect.l2": "<strong>Identifiers and cookies</strong> set by analytics and advertising tools, including Google Analytics, Meta Pixel, and Microsoft Clarity.",
+      "collect.l3": "<strong>Session interaction data</strong> collected by Microsoft Clarity, including clicks, scrolls, mouse movement, and page structure used to reconstruct a visit.",
+      "collect.l4": "<strong>Email address and form fields</strong> if you submit the HVHZ checklist form on the homepage.",
+      "collect.l5": "<strong>Correspondence</strong> if you email us, including the address you write from and the contents of your message.",
+      "collect.l6": "<strong>Language preference</strong> stored in your browser’s local storage under the key <code>palma.lang</code> so the site can remember English or Spanish. This value stays on your device.",
+      "collect.p2": "We do not ask for account passwords on this site. We do not collect payment card numbers on tools.palma.llc.",
+      "tracking.title": "Tracking technologies currently active",
+      "tracking.p1": "The following tools are loaded on pages of tools.palma.llc, including this Privacy Policy page.",
+      "ga.title": "Google Analytics 4",
+      "ga.p1": "We use Google Analytics 4 with measurement ID <code>G-YBQ1SM3F7M</code>. Google’s script loads from <code>googletagmanager.com</code> and records page views and related usage data. Google Analytics uses cookies such as <code>_ga</code> to distinguish visitors and sessions. We use this data to understand traffic and to support advertising measurement and retargeting. Google’s privacy policy is at <a href=\"https://policies.google.com/privacy\" target=\"_blank\" rel=\"noopener\">policies.google.com/privacy</a>. You can opt out of Google Analytics with the <a href=\"https://tools.google.com/dlpage/gaoptout\" target=\"_blank\" rel=\"noopener\">Google Analytics Opt-out Browser Add-on</a>.",
+      "meta.title": "Meta Pixel",
+      "meta.p1": "We use the Meta Pixel with ID <code>428330677033994</code>. The pixel loads from <code>connect.facebook.net</code> and sends a PageView event when a page loads. If JavaScript is disabled, a noscript image request is sent to Facebook. Meta may set cookies such as <code>_fbp</code> and use this data for advertising, measurement, and retargeting. Meta’s privacy policy is at <a href=\"https://www.facebook.com/privacy/policy/\" target=\"_blank\" rel=\"noopener\">facebook.com/privacy/policy</a>. You can manage ad preferences in your Meta account settings.",
+      "clarity.title": "Microsoft Clarity",
+      "clarity.p1": "We use Microsoft Clarity with project ID <code>wefumv75a3</code>. Clarity records how visitors use the site, including clicks, scrolling, mouse movement, and a reconstruction of the page. It also receives custom events from this site, such as tool-card clicks and checklist form submissions. Clarity sets cookies such as <code>_clck</code> and <code>_clsk</code>. Microsoft’s privacy statement is at <a href=\"https://privacy.microsoft.com/privacystatement\" target=\"_blank\" rel=\"noopener\">privacy.microsoft.com/privacystatement</a>.",
+      "vercel.title": "Vercel Insights",
+      "vercel.p1": "This site is hosted on Vercel and loads Vercel Web Analytics from <code>/_vercel/insights/script.js</code>. Vercel Analytics records page views and custom events such as tool clicks and checklist submissions. Vercel states that Web Analytics does not use cookies. Visitors are identified with a hash derived from the request that is discarded after 24 hours. Data points can include timestamp, URL, referrer, filtered query parameters, coarse location, operating system, browser, and device type. Vercel’s analytics privacy documentation is at <a href=\"https://vercel.com/docs/analytics/privacy-policy\" target=\"_blank\" rel=\"noopener\">vercel.com/docs/analytics/privacy-policy</a>.",
+      "fonts.title": "Google Fonts",
+      "fonts.p1": "Pages on this site load the Playfair Display and Inter fonts from Google Fonts. That request sends your IP address and browser information to Google.",
+      "forms.title": "Email form and contact submissions",
+      "forms.p1": "The homepage includes a form that asks for an email address in exchange for the free South Florida HVHZ Permit Checklist PDF. If you submit the form, the fields sent with that request are:",
+      "forms.l1": "The email address you enter",
+      "forms.l2": "A subject line identifying the download as a lead from tools.palma.llc",
+      "forms.l3": "A source tag of <code>tools.palma.llc landing</code>",
+      "forms.l4": "A hidden anti-spam field",
+      "forms.p2": "The form is configured to post to Formspree. Until a live Formspree form ID is connected, the page still delivers the PDF after you enter an email, and the address is not transmitted to Formspree. Submitting the form still sends a <code>lead_captured</code> event to Vercel Analytics and Microsoft Clarity. That event does not include the email address.",
+      "forms.p3": "When form delivery is active, we use submitted email addresses to send the checklist and, unless you unsubscribe, related permit information. We do not sell email addresses. The homepage states that we never share your email; we share it only with processors needed to deliver the form, as described below.",
+      "forms.note": "This site does not host a separate contact form. “Contact” and “Talk to a Specialist” links go to <a href=\"https://app.palma.llc/\">app.palma.llc</a>, which may collect additional information under that app’s own practices. You can also email <a href=\"mailto:office@palma.llc\">office@palma.llc</a>.",
+      "use.title": "How we use information",
+      "use.l1": "To operate and improve tools.palma.llc",
+      "use.l2": "To measure traffic, which tools visitors open, and whether the checklist form is used",
+      "use.l3": "To understand on-page behavior through heatmaps and session recordings",
+      "use.l4": "To measure advertising and to retarget visitors with ads on Google and Meta platforms",
+      "use.l5": "To deliver the checklist and respond to privacy or business inquiries",
+      "use.l6": "To protect the site against spam and abuse",
+      "share.title": "How we share information",
+      "share.p1": "We do not sell personal information. We share information with service providers that help us run this site, including:",
+      "share.l1": "Google (Analytics and Fonts)",
+      "share.l2": "Meta (Meta Pixel)",
+      "share.l3": "Microsoft (Clarity)",
+      "share.l4": "Vercel (hosting and Web Analytics)",
+      "share.l5": "Formspree, if and when the checklist form is connected to a live Formspree endpoint",
+      "share.p2": "These providers process information under their own terms and privacy policies. We may also disclose information if required by law, or to protect the rights, safety, and property of Palma, our visitors, or others.",
+      "choices.title": "Your choices and rights",
+      "choices.p1": "You can limit cookies through your browser settings, use the Google Analytics opt-out add-on, and adjust ad settings in your Google and Meta accounts. Blocking cookies may affect analytics and advertising features. The site will still load.",
+      "choices.p2": "Depending on where you live, you may have the right to request access to, correction of, or deletion of personal information we hold about you, and to ask questions about this policy. To make a request, email <a href=\"mailto:office@palma.llc\">office@palma.llc</a>. We may need to verify your identity before fulfilling a request.",
+      "choices.p3": "This site is intended for adults seeking permit and property information. We do not knowingly collect personal information from children under 13.",
+      "retain.title": "Retention",
+      "retain.p1": "We keep information for as long as needed for the purposes in this policy, including analytics retention periods set by Google, Meta, Microsoft, and Vercel, and for as long as needed to respond to inquiries. Checklist emails, once collected, are kept until you ask us to delete them or until they are no longer needed for the stated purpose.",
+      "changes.title": "Changes to this policy",
+      "changes.p1": "We may update this Privacy Policy when our tools or practices change. The “Last updated” date at the top of this page will change when we do. Continued use of tools.palma.llc after an update means you acknowledge the revised policy.",
+      "contact.title": "Contact",
+      "contact.p1": "Privacy questions and data requests: <a href=\"mailto:office@palma.llc\">office@palma.llc</a>",
+      "contact.p2": "Palma Building Solutions<br />Website: <a href=\"https://tools.palma.llc\">tools.palma.llc</a><br />Main site: <a href=\"https://palma.llc\">palma.llc</a>",
+      "footer.about": "Permitting and project coordination in Florida. Helping property owners, realtors, and developers navigate the permit process with confidence. Palma Building Solutions coordinates a network of independently licensed Florida professionals and is not itself an engineering or contracting firm.",
+      "footer.col1": "Tools",
+      "footer.col2": "Company",
+      "footer.t2": "Start a Project",
+      "footer.t3": "Permit History Check",
+      "footer.c1": "Main Site",
+      "footer.c2": "Contact",
+      "footer.privacy": "Privacy Policy",
+      "footer.copy": "&copy; <span id=\"yr\"></span> Palma Building Solutions. All rights reserved."
+    },
+    es: {
+      "nav.tools": "Herramientas",
+      "nav.checklist": "PDF Gratis",
+      "nav.main": "Sitio Principal →",
+      "policy.eyebrow": "Legal",
+      "policy.title": "Política de Privacidad",
+      "policy.updated": "Última actualización: 28 de diciembre de 2026. Esta política cubre solo tools.palma.llc.",
+      "toc.title": "En esta página",
+      "toc.who": "Quiénes somos",
+      "toc.collect": "Qué recopilamos",
+      "toc.tracking": "Tecnologías de seguimiento",
+      "toc.forms": "Correo y contacto",
+      "toc.use": "Cómo usamos la información",
+      "toc.share": "Divulgación",
+      "toc.choices": "Sus opciones",
+      "toc.retain": "Conservación",
+      "toc.contact": "Contacto",
+      "who.title": "Quiénes somos",
+      "who.p1": "Esta Política de Privacidad describe cómo Palma Building Solutions (“Palma”, “nosotros”) recopila, usa y comparte información cuando usted visita <a href=\"https://tools.palma.llc\">tools.palma.llc</a>.",
+      "who.p2": "Palma Building Solutions coordina permisos y proyectos en Florida. No somos una firma de ingeniería ni de construcción. Herramientas enlazadas como Permit Ready, Start a Project, Permit History Check y Palma Permit funcionan en sitios separados y pueden tener sus propias prácticas de privacidad.",
+      "collect.title": "Información que recopilamos",
+      "collect.p1": "Cuando usted usa este sitio, nosotros y nuestros proveedores recopilamos información en estas categorías:",
+      "collect.l1": "<strong>Datos de uso y del dispositivo</strong>, como páginas vistas, URL de referencia, ubicación aproximada derivada de la dirección IP, navegador, sistema operativo, tipo de dispositivo y eventos de interacción (por ejemplo, qué tarjeta de herramienta pulsa).",
+      "collect.l2": "<strong>Identificadores y cookies</strong> establecidos por herramientas de analítica y publicidad, incluidas Google Analytics, Meta Pixel y Microsoft Clarity.",
+      "collect.l3": "<strong>Datos de interacción de sesión</strong> recopilados por Microsoft Clarity, incluidos clics, desplazamiento, movimiento del mouse y la estructura de la página usada para reconstruir una visita.",
+      "collect.l4": "<strong>Correo electrónico y campos del formulario</strong> si envía el formulario de la lista HVHZ en la página de inicio.",
+      "collect.l5": "<strong>Correspondencia</strong> si nos escribe, incluida la dirección desde la que envía el mensaje y su contenido.",
+      "collect.l6": "<strong>Preferencia de idioma</strong> guardada en el almacenamiento local del navegador bajo la clave <code>palma.lang</code> para recordar inglés o español. Este valor permanece en su dispositivo.",
+      "collect.p2": "No pedimos contraseñas de cuenta en este sitio. No recopilamos números de tarjeta de pago en tools.palma.llc.",
+      "tracking.title": "Tecnologías de seguimiento activas",
+      "tracking.p1": "Las siguientes herramientas se cargan en las páginas de tools.palma.llc, incluida esta Política de Privacidad.",
+      "ga.title": "Google Analytics 4",
+      "ga.p1": "Usamos Google Analytics 4 con el ID de medición <code>G-YBQ1SM3F7M</code>. El script de Google se carga desde <code>googletagmanager.com</code> y registra páginas vistas y datos de uso relacionados. Google Analytics usa cookies como <code>_ga</code> para distinguir visitantes y sesiones. Usamos estos datos para entender el tráfico y para medición publicitaria y retargeting. La política de privacidad de Google está en <a href=\"https://policies.google.com/privacy\" target=\"_blank\" rel=\"noopener\">policies.google.com/privacy</a>. Puede inhabilitar Google Analytics con el <a href=\"https://tools.google.com/dlpage/gaoptout\" target=\"_blank\" rel=\"noopener\">complemento de inhabilitación de Google Analytics</a>.",
+      "meta.title": "Meta Pixel",
+      "meta.p1": "Usamos Meta Pixel con el ID <code>428330677033994</code>. El píxel se carga desde <code>connect.facebook.net</code> y envía un evento PageView cuando se carga una página. Si JavaScript está desactivado, se envía una solicitud de imagen noscript a Facebook. Meta puede establecer cookies como <code>_fbp</code> y usar estos datos para publicidad, medición y retargeting. La política de privacidad de Meta está en <a href=\"https://www.facebook.com/privacy/policy/\" target=\"_blank\" rel=\"noopener\">facebook.com/privacy/policy</a>. Puede administrar las preferencias de anuncios en la configuración de su cuenta de Meta.",
+      "clarity.title": "Microsoft Clarity",
+      "clarity.p1": "Usamos Microsoft Clarity con el ID de proyecto <code>wefumv75a3</code>. Clarity registra cómo los visitantes usan el sitio, incluidos clics, desplazamiento, movimiento del mouse y una reconstrucción de la página. También recibe eventos personalizados de este sitio, como clics en tarjetas de herramientas y envíos del formulario de la lista. Clarity establece cookies como <code>_clck</code> y <code>_clsk</code>. La declaración de privacidad de Microsoft está en <a href=\"https://privacy.microsoft.com/privacystatement\" target=\"_blank\" rel=\"noopener\">privacy.microsoft.com/privacystatement</a>.",
+      "vercel.title": "Vercel Insights",
+      "vercel.p1": "Este sitio está alojado en Vercel y carga Vercel Web Analytics desde <code>/_vercel/insights/script.js</code>. Vercel Analytics registra páginas vistas y eventos personalizados como clics en herramientas y envíos de la lista. Vercel indica que Web Analytics no usa cookies. Los visitantes se identifican con un hash derivado de la solicitud que se descarta después de 24 horas. Los datos pueden incluir marca de tiempo, URL, referente, parámetros de consulta filtrados, ubicación aproximada, sistema operativo, navegador y tipo de dispositivo. La documentación de privacidad de analítica de Vercel está en <a href=\"https://vercel.com/docs/analytics/privacy-policy\" target=\"_blank\" rel=\"noopener\">vercel.com/docs/analytics/privacy-policy</a>.",
+      "fonts.title": "Google Fonts",
+      "fonts.p1": "Las páginas de este sitio cargan las fuentes Playfair Display e Inter desde Google Fonts. Esa solicitud envía su dirección IP e información del navegador a Google.",
+      "forms.title": "Formulario de correo y envíos de contacto",
+      "forms.p1": "La página de inicio incluye un formulario que pide un correo electrónico a cambio del PDF gratuito de la lista de verificación HVHZ del Sur de Florida. Si envía el formulario, los campos de esa solicitud son:",
+      "forms.l1": "El correo electrónico que ingresa",
+      "forms.l2": "Un asunto que identifica la descarga como un lead de tools.palma.llc",
+      "forms.l3": "Una etiqueta de origen <code>tools.palma.llc landing</code>",
+      "forms.l4": "Un campo oculto contra spam",
+      "forms.p2": "El formulario está configurado para enviarse a Formspree. Hasta que se conecte un ID de formulario de Formspree activo, la página igual entrega el PDF después de que usted ingresa un correo, y la dirección no se transmite a Formspree. Enviar el formulario igual dispara un evento <code>lead_captured</code> en Vercel Analytics y Microsoft Clarity. Ese evento no incluye el correo electrónico.",
+      "forms.p3": "Cuando la entrega del formulario esté activa, usamos los correos enviados para mandar la lista y, salvo que cancele la suscripción, información relacionada con permisos. No vendemos correos electrónicos. La página de inicio indica que nunca compartimos su correo; lo compartimos solo con procesadores necesarios para entregar el formulario, como se describe abajo.",
+      "forms.note": "Este sitio no tiene un formulario de contacto aparte. Los enlaces “Contacto” y “Hablar con un especialista” llevan a <a href=\"https://app.palma.llc/\">app.palma.llc</a>, que puede recopilar información adicional según las prácticas de esa aplicación. También puede escribir a <a href=\"mailto:office@palma.llc\">office@palma.llc</a>.",
+      "use.title": "Cómo usamos la información",
+      "use.l1": "Para operar y mejorar tools.palma.llc",
+      "use.l2": "Para medir el tráfico, qué herramientas abren los visitantes y si se usa el formulario de la lista",
+      "use.l3": "Para entender el comportamiento en la página mediante mapas de calor y grabaciones de sesión",
+      "use.l4": "Para medir publicidad y volver a mostrar anuncios a visitantes en plataformas de Google y Meta",
+      "use.l5": "Para entregar la lista y responder consultas de privacidad o de negocio",
+      "use.l6": "Para proteger el sitio contra spam y abuso",
+      "share.title": "Cómo compartimos la información",
+      "share.p1": "No vendemos información personal. Compartimos información con proveedores que nos ayudan a operar este sitio, incluidos:",
+      "share.l1": "Google (Analytics y Fonts)",
+      "share.l2": "Meta (Meta Pixel)",
+      "share.l3": "Microsoft (Clarity)",
+      "share.l4": "Vercel (alojamiento y Web Analytics)",
+      "share.l5": "Formspree, si y cuando el formulario de la lista se conecte a un endpoint activo de Formspree",
+      "share.p2": "Estos proveedores tratan la información según sus propios términos y políticas de privacidad. También podemos divulgar información si la ley lo exige, o para proteger los derechos, la seguridad y la propiedad de Palma, de nuestros visitantes o de otras personas.",
+      "choices.title": "Sus opciones y derechos",
+      "choices.p1": "Puede limitar las cookies en la configuración del navegador, usar el complemento de inhabilitación de Google Analytics y ajustar la configuración de anuncios en sus cuentas de Google y Meta. Bloquear cookies puede afectar las funciones de analítica y publicidad. El sitio seguirá cargando.",
+      "choices.p2": "Según el lugar donde viva, puede tener derecho a solicitar acceso, corrección o eliminación de la información personal que tengamos sobre usted, y a hacer preguntas sobre esta política. Para hacer una solicitud, escriba a <a href=\"mailto:office@palma.llc\">office@palma.llc</a>. Es posible que debamos verificar su identidad antes de atender la solicitud.",
+      "choices.p3": "Este sitio está dirigido a adultos que buscan información de permisos y propiedades. No recopilamos a sabiendas información personal de menores de 13 años.",
+      "retain.title": "Conservación",
+      "retain.p1": "Conservamos la información durante el tiempo necesario para los fines de esta política, incluidos los plazos de retención de analítica de Google, Meta, Microsoft y Vercel, y el tiempo necesario para responder consultas. Los correos de la lista, una vez recopilados, se conservan hasta que usted pida eliminarlos o hasta que ya no sean necesarios para el fin indicado.",
+      "changes.title": "Cambios a esta política",
+      "changes.p1": "Podemos actualizar esta Política de Privacidad cuando cambien nuestras herramientas o prácticas. La fecha de “Última actualización” en la parte superior de esta página cambiará cuando lo hagamos. El uso continuado de tools.palma.llc después de una actualización significa que usted reconoce la política revisada.",
+      "contact.title": "Contacto",
+      "contact.p1": "Preguntas de privacidad y solicitudes de datos: <a href=\"mailto:office@palma.llc\">office@palma.llc</a>",
+      "contact.p2": "Palma Building Solutions<br />Sitio web: <a href=\"https://tools.palma.llc\">tools.palma.llc</a><br />Sitio principal: <a href=\"https://palma.llc\">palma.llc</a>",
+      "footer.about": "Coordinación de permisos y proyectos en Florida. Ayudamos a propietarios, realtors y desarrolladores a navegar el proceso de permisos con confianza. Palma Building Solutions coordina una red de profesionales con licencia independiente en Florida y no es una firma de ingeniería ni de construcción.",
+      "footer.col1": "Herramientas",
+      "footer.col2": "Empresa",
+      "footer.t2": "Iniciar un Proyecto",
+      "footer.t3": "Verificar Historial",
+      "footer.c1": "Sitio Principal",
+      "footer.c2": "Contacto",
+      "footer.privacy": "Política de Privacidad",
+      "footer.copy": "&copy; <span id=\"yr\"></span> Palma Building Solutions. Todos los derechos reservados."
+    }
+  };
+
+  function applyLang(lang) {
+    if (!I18N[lang]) lang = "en";
+    document.documentElement.lang = lang;
+    const dict = I18N[lang];
+    document.querySelectorAll("[data-i18n]").forEach(el => {
+      const key = el.getAttribute("data-i18n");
+      if (dict[key] !== undefined) el.innerHTML = dict[key];
+    });
+    document.querySelectorAll(".lang-toggle button").forEach(b => {
+      const active = b.getAttribute("data-lang") === lang;
+      b.classList.toggle("active", active);
+      b.setAttribute("aria-pressed", active ? "true" : "false");
+    });
+    const yr = document.getElementById("yr");
+    if (yr) yr.textContent = new Date().getFullYear();
+    const titles = { en: "Privacy Policy | Palma Building Solutions Tools", es: "Política de Privacidad | Palma Building Solutions Tools" };
+    document.title = titles[lang] || titles.en;
+    try { localStorage.setItem("palma.lang", lang); } catch (e) {}
+  }
+
+  (function(){
+    let saved = null;
+    try { saved = localStorage.getItem("palma.lang"); } catch (e) {}
+    const browser = (navigator.language || "en").slice(0,2).toLowerCase();
+    const initial = saved || (browser === "es" ? "es" : "en");
+    applyLang(initial);
+    document.querySelectorAll(".lang-toggle button").forEach(b => {
+      b.addEventListener("click", () => applyLang(b.getAttribute("data-lang")));
+    });
+  })();
+
+  (function(){
+    const nav = document.getElementById("topnav");
+    if (!nav) return;
+    const onScroll = () => {
+      nav.classList.toggle("is-scrolled", window.scrollY > 20);
+    };
+    window.addEventListener("scroll", onScroll, { passive: true });
+    onScroll();
+  })();
+</script>
+
+<script>
+  window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+</script>
+<script defer src="/_vercel/insights/script.js"></script>
+
+<script type="text/javascript">
+  (function(c,l,a,r,i,t,y){
+    c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+    t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+    y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+  })(window, document, "clarity", "script", "wefumv75a3");
+</script>
+
+</body>
+</html>
